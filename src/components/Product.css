@@ -1,0 +1,28 @@
+.NavigationBar {
+    height:30px;
+    width: 100%;
+    padding: 15px 40px; 
+    color:brown;
+}
+
+.linkTags {
+    display: flex;
+    justify-content: space-around ;
+    align-items: center;
+    gap: 50px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.links2 a {
+    text-decoration: none;
+    color: green;
+    font-size: 18px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.links2 a:hover {
+    color:black;
+}
