@@ -1,8 +1,8 @@
-# 🍰Sweet Cravings - Backery Website
+# 🍰Sweet Cravings - Bakery Website
 
 ## 📌About the Project
 
-Sweet Cravings is a responsive backery website developed using React JS. It provides an alternative interface where users can explore different backery products, discover delicious treats and manage their shopping cart.
+Sweet Cravings is a responsive bakery website developed using React JS. It provides an alternative interface where users can explore different bakery products, discover delicious treats and manage their shopping cart.
 
 ## 🚀Technologies Used
 
@@ -18,7 +18,7 @@ Sweet Cravings is a responsive backery website developed using React JS. It prov
 - Alternative Home Page
 - About Us Page
 - Product Listing
-- Different Backery Categories
+- Different Bakery Categories
 - Shopping Cart
 - Add to Cart Functionality
 - Delete Items from Cart
@@ -28,7 +28,7 @@ Sweet Cravings is a responsive backery website developed using React JS. It prov
 
 Made with ❤️ using React JS.
 
-Project Name: Sweet Cravings - Backery Website
+Project Name: Sweet Cravings - Bakery Website
 
 
 ## 📸Screenshots
